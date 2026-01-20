@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#c49a6c" />
+      <stop offset="100%" stop-color="#5b3a22" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <path d="M260 560 C340 420 520 360 620 420 C690 280 860 260 960 360 C980 500 860 580 700 600 C500 660 320 640 260 560 Z" fill="#7a4a2c" opacity="0.9" />
+  <path d="M360 520 C430 440 520 420 600 470 C680 420 780 420 850 480" stroke="#4c2c18" stroke-width="26" stroke-linecap="round" fill="none" opacity="0.6" />
+  <text x="140" y="720" fill="#fff4e5" font-family="'Segoe UI', sans-serif" font-size="48">Horse Manure</text>
+</svg>

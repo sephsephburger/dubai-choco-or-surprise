@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#f6d4b1" />
+      <stop offset="100%" stop-color="#6b3c25" />
+    </radialGradient>
+    <linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b3c25" />
+      <stop offset="100%" stop-color="#3b2114" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" />
+  <rect x="140" y="180" width="920" height="400" rx="50" fill="#3d2417" opacity="0.5" />
+  <path d="M180 220 h840 v200 c0 80-60 140-140 140 H320 c-80 0-140-60-140-140z" fill="url(#drip)" opacity="0.8" />
+  <circle cx="420" cy="360" r="100" fill="#d9a06f" opacity="0.8" />
+  <circle cx="700" cy="420" r="130" fill="#f2c9a0" opacity="0.7" />
+  <text x="140" y="720" fill="#fff0df" font-family="'Segoe UI', sans-serif" font-size="48">Kunafa Crumble</text>
+</svg>
