@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dubai Choco or Surprise?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Vibecode Challenge</p>
+        <h1>Dubai Chocolate or Surprise?</h1>
+        <p class="subtitle">
+          Guess whether the photo is silky Dubai chocolate or animal poop. Make the call, keep the
+          streak alive.
+        </p>
+      </header>
+
+      <section class="game">
+        <div class="photo-card" id="photo-card">
+          <img id="photo" alt="Guessable item" />
+          <div class="photo-overlay" id="photo-overlay">Loading…</div>
+        </div>
+
+        <div class="controls">
+          <button class="btn chocolate" data-guess="chocolate">Dubai Chocolate</button>
+          <button class="btn poop" data-guess="poop">Animal Poop</button>
+        </div>
+
+        <div class="status">
+          <div class="stat">
+            <span class="label">Score</span>
+            <span class="value" id="score">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">Streak</span>
+            <span class="value" id="streak">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">Left</span>
+            <span class="value" id="remaining">0</span>
+          </div>
+        </div>
+
+        <div class="result" id="result" aria-live="polite"></div>
+
+        <div class="actions">
+          <button class="btn ghost" id="next">Next Photo</button>
+          <button class="btn ghost" id="reset">Shuffle Deck</button>
+        </div>
+      </section>
+
+      <section class="rules">
+        <h2>How to play</h2>
+        <ul>
+          <li>Look at the photo and trust your instincts.</li>
+          <li>Tap a guess. Correct picks earn points and build streaks.</li>
+          <li>Run out of photos? Shuffle the deck and keep vibing.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made for vibecode fun. Illustrations are bundled locally for offline previews.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
